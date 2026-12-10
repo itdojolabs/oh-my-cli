@@ -15,7 +15,7 @@ set -o pipefail
 
 NF_VERSION="v3.4.0"          # https://github.com/ryanoasis/nerd-fonts/releases
 CATPPUCCIN_VERSION="v2.3.0"  # https://github.com/catppuccin/tmux/releases
-REPO_RAW="https://raw.githubusercontent.com/itdojo/oh-my-cli/main"
+REPO_RAW="https://raw.githubusercontent.com/itdojolabs/oh-my-cli/main"
 TMUX_DIR="$HOME/.config/tmux"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OS="$(uname -s)"
