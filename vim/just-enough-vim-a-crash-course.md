@@ -158,7 +158,7 @@ In vim:
 ```bash
 cd
 
-git clone https://github.com/itdojo/oh-my-cli.git
+git clone https://github.com/itdojolabs/oh-my-cli.git
 
 cd oh-my-cli
 ```

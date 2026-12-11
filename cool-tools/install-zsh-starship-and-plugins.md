@@ -21,7 +21,7 @@ You also need a **Nerd Font**. Starship's default prompt draws icons and powerli
 > When needed, the script will prompt you for your password.
 
 ```shell
-git clone https://github.com/itdojo/oh-my-cli.git
+git clone https://github.com/itdojolabs/oh-my-cli.git
 
 cd oh-my-cli/scripts
 
